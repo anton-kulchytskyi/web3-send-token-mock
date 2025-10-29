@@ -1,0 +1,16 @@
+{
+  "name": "web3-send-token-mock",
+  "version": "1.0.0",
+  "description": "Mock demo for sending ETH or ERC20 tokens using ethers.js.",
+  "main": "send.js",
+  "type": "module",
+  "scripts": {
+    "start": "node send.js",
+    "demo": "node send.js --mock --to 0x1234567890abcdef1234567890abcdef12345678 --amount 1.5",
+    "test": "node tests.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^6.10.0"
+  }
+}
